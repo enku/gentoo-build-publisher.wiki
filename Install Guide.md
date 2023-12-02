@@ -325,7 +325,7 @@ gbp addmachine base https://github.com/enku/gbp-machines.git
 ```
 
 Now that we have a machine build job, let's give it a whirl.  Ordinarily this
-job will trigger automatically after sucessful repo builds. However we can
+job will trigger automatically after successful repo builds. However we can
 trigger a build manually from the shell:
 
 ```sh

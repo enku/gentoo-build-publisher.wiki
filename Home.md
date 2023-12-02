@@ -12,11 +12,11 @@ packages from source, and then installing the built files onto your system.
 This provides the user with plenty of flexibility, which is primarily why
 Gentoo users prefer Gentoo. However this can also be time consuming and, in
 the case of failed builds, can result in a system that's inconsistent. In
-addition, if software maintanance is not down regularly, updating an old
+addition, if software maintenance is not down regularly, updating an old
 system can be difficult.
 
 Gentoo Build Publisher is a system that serves Gentoo build repositories
-(ebuilds) and binary packages built on them in a consitent manner. It can do
+(ebuilds) and binary packages built on them in a consistent manner. It can do
 this for multiple machines in multiple configurations. Additionally, Gentoo
 Build Publisher can host the machine build configuration from version control,
 and serve it along with the ebuilds and binary packages built from them. And
@@ -26,7 +26,7 @@ it provides these cleanly, consistently, and continuously.
 
 For me Gentoo Build Publisher (GBP) solves the following problems:
 
-- Building packages for machines continously so I don't have to remember to
+- Building packages for machines continuously so I don't have to remember to
   and doing so automatically without user input.
 - Providing binary packages for my machines so I don't have to build software
   locally.
