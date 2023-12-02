@@ -77,14 +77,15 @@ Install the required Gentoo packages:
 
 ```sh
 # unmask jenkins-bin if in the stable tree
-echo dev-util/jenkins-bin >> /etc/portage/package.accept_keywords
-echo app-misc/mime-types nginx >> /etc/portage/package.use
+echo dev-util/jenkins-bin > /etc/portage/package.accept_keywords/jenkins-bin
+echo app-misc/mime-types nginx > /etc/portage/package.use/gentoo-bin-publisher
+echo net-firewall/iptables nftables >> /etc/portage/package.use/gentoo-bin-publisher
 emerge --verbose --ask --noreplace \
     app-admin/sudo \
     app-containers/buildah \
     app-containers/runc \
     dev-db/postgresql \
-    dev-lang/python:3.10 \
+    dev-lang/python:3.11 \
     dev-util/jenkins-bin \
     dev-vcs/git \
     net-misc/rabbitmq-server \
@@ -129,11 +130,11 @@ Configure PostgreSQL and start the service.
 
 ```sh
 emerge --config postgresql
-systemctl enable --now postgresql-15.service
+systemctl enable --now postgresql-16.service
 ```
 
-> **_NOTE:_**  If a version of PostgreSQL other than 15 was installed,
-> replace the `15` the major version number that was installed.
+> **_NOTE:_**  If a version of PostgreSQL other than 16 was installed,
+> replace the `16` the major version number that was installed.
 
 Create the role for gbp.
 
@@ -163,7 +164,7 @@ Install the Python packages in the `gbp` user's home directory.
 ```sh
 cd /home/gbp
 sudo -u gbp -H git clone https://github.com/enku/gentoo-build-publisher.git
-sudo -u gbp -H python3.10 -m venv .
+sudo -u gbp -H python3.11 -m venv .
 sudo -u gbp -H ./bin/pip install -e ./gentoo-build-publisher gunicorn psycopg
 mkdir -p /usr/local/bin
 ln -s /home/gbp/bin/gbp /usr/local/bin/gbp
