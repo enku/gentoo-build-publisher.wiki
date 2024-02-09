@@ -67,7 +67,8 @@ You might benefit from Gentoo Build Publisher if:
 
 ## How to Install It
 
-Please refer to the [Install Guide](Install+Guide) for installing GBP. Like
-Gentoo Linux itself, there is no single way to install GBP. However the Guide
-will tell you how it can be installed in a single (virtual) machine
-configuration.
+Please refer to the [Install
+Guide](https://github.com/enku/gentoo-build-publisher/blob/master/docs/how-to-install.md#gentoo-build-publisher-install-guide)
+for installing GBP. Like Gentoo Linux itself, there is no single way to
+install GBP. However the Guide will tell you how it can be installed in a
+single (virtual) machine configuration.
